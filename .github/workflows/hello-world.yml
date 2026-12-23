@@ -1,0 +1,14 @@
+name :  MY First Workflow
+
+on : 
+  push :
+    branches :
+      - mian
+
+jobs :
+  build :
+    runs-on : ubuntu-lastest
+
+    steps :
+    - name : Say Hello
+      run : echo "Hello, Github Actions!"
