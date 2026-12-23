@@ -1,14 +1,17 @@
-name :  MY First Workflow
+name: MY First Workflow
 
-on : 
-  push :
-    branches :
+on:
+  push:
+    branches:
       - main
 
-jobs :
-  build :
-    runs-on : ubuntu-latest
+jobs:
+  build:
+    runs-on: ubuntu-latest
 
-    steps :
-      - name : Say Hello
-        run : echo "Hello, Github Actions!"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Say Hello
+        run: echo "Hello, Github Actions!"
