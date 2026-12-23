@@ -3,12 +3,12 @@ name :  MY First Workflow
 on : 
   push :
     branches :
-      - mian
+      - main
 
 jobs :
   build :
-    runs-on : ubuntu-lastest
+    runs-on : ubuntu-latest
 
     steps :
-    - name : Say Hello
-      run : echo "Hello, Github Actions!"
+      - name : Say Hello
+        run : echo "Hello, Github Actions!"
